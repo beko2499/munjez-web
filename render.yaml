@@ -1,0 +1,14 @@
+# Render Blueprint — Munjez Landing (Next.js)
+services:
+  - type: web
+    name: munjez-web
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
